@@ -16,6 +16,10 @@ GiveConnect Malaysia is my attempt to fix this problem. The goal is to help peop
 - understand what to give, before they give
 - prepare in-kind donations that are useful, instead of guessing
 
+## How it was built
+
+This website was built with an AI tool (Manus) as part of my assignment. I came up with the idea and the problem to solve, and used AI to help build the website.
+
 ## How to open
 
 1. Go to the live website above, or
